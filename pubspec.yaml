@@ -1,0 +1,27 @@
+name: moodmatch_spotify
+description: MoodMatch - Spotify Developer Web API ile ruh haline göre kişiselleştirilmiş müzik eşleştirme ve çalma listesi oluşturma uygulaması.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  crypto: ^3.0.5
+  flutter_web_auth_2: ^4.0.1
+  flutter_secure_storage: ^9.2.2
+  url_launcher: ^6.3.1
+  google_fonts: ^6.2.1
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
