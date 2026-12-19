@@ -5,7 +5,6 @@ import 'package:url_launcher/url_launcher.dart';
 import '../models/mood.dart';
 import '../models/spotify_models.dart';
 import '../providers/mood_match_provider.dart';
-import '../theme/app_theme.dart';
 import '../widgets/track_tile.dart';
 
 class ResultsScreen extends StatelessWidget {
